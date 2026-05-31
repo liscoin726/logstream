@@ -1,0 +1,9 @@
+{
+  "name": "logstream",
+  "version": "1.0.0",
+  "description": "Log aggregation and routing with filtering",
+  "main": "src/index.js",
+  "keywords": ["logging", "aggregation", "stream", "filter"],
+  "author": "liscoin726",
+  "license": "ISC"
+}
